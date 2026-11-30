@@ -2,7 +2,7 @@
 
 Upload a folder of videos to YouTube as **scheduled releases**: each video is uploaded as private with a publish time, and YouTube makes it public at that moment.
 
-- **Zero dependencies.** Node 20 or newer, nothing to install but the package.
+- **Zero dependencies.** Node 20 or newer, nothing to install but this repo.
 - **Safe to re-run.** Videos already on the channel are detected (state file, then title match) and skipped.
 - **Stops cleanly at YouTube's daily limits** and tells you what is left, so a daily cron can finish a big batch over a few days.
 - **Checks its own work.** `status` asks YouTube whether each video is really scheduled.
@@ -13,7 +13,7 @@ It was written to schedule 44 help-centre videos for [Freelysta](https://freelys
 ## Quick start
 
 ```bash
-npm install -g yt-schedule        # or: npx yt-schedule ...
+npm install -g github:myainor/yt-schedule     # or clone the repo and run: node bin/yt-schedule.js ...
 
 yt-schedule auth client_secret.json      # once, opens your browser
 yt-schedule validate schedule.json       # check the file and the videos
