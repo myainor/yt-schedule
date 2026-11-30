@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+# Never commit OAuth client files, tokens or upload state
+client_secret*.json
+client_secrets*.json
+credentials.json
+*.state.json
+.env

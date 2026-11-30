@@ -1,0 +1,28 @@
+{
+  "defaults": {
+    "language": "en",
+    "categoryId": "22",
+    "madeForKids": false,
+    "tags": ["tutorial"]
+  },
+  "schedule": {
+    "start": "2026-12-04T18:30:00+05:30",
+    "everyHours": 24
+  },
+  "videos": [
+    {
+      "id": "getting-started",
+      "file": "videos/getting-started.mp4",
+      "title": "Getting started",
+      "description": "A two minute tour.",
+      "thumbnail": "videos/getting-started.png"
+    },
+    {
+      "id": "invoices",
+      "file": "videos/invoices.mp4",
+      "title": "Send your first invoice",
+      "description": "Create and send an invoice.",
+      "publishAt": "2026-12-10T09:00:00Z"
+    }
+  ]
+}

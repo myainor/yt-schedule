@@ -1,0 +1,43 @@
+{
+  "name": "yt-schedule",
+  "version": "0.1.0",
+  "description": "Upload a folder of videos to YouTube as scheduled releases (private until a publish time). Zero dependencies, safe to re-run, stops cleanly at YouTube's daily limits.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "yt-schedule": "./bin/yt-schedule.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myainor/yt-schedule.git"
+  },
+  "homepage": "https://github.com/myainor/yt-schedule",
+  "bugs": "https://github.com/myainor/yt-schedule/issues",
+  "keywords": [
+    "youtube",
+    "youtube-api",
+    "youtube-data-api",
+    "scheduler",
+    "upload",
+    "cli",
+    "publishAt",
+    "bulk-upload"
+  ],
+  "author": "Karan Dixit <dixitk941@gmail.com>"
+}
